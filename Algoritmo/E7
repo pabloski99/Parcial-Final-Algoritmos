@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+ float centigrados, reamur;
+    cout << "Ingresa la temperatura en grados centígrados: ";
+    cin >> centigrados;
+    reamur = centigrados * 0.8;
+    cout << "La temperatura en grados Réaumur es: " << reamur << " °Ré" << endl;
+
+    return 0;
+
+
+}

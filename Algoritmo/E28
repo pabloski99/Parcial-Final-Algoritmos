@@ -1,0 +1,35 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int horas, minutos, segundos;
+    cout << "Ingresa la hora (0–23): ";
+    cin >> horas;
+    cout << "Ingresa los minutos (0–59): ";
+    cin >> minutos;
+    cout << "Ingresa los segundos (0–59): ";
+    cin >> segundos;
+    if (horas < 0 || horas > 23 || minutos < 0 || minutos > 59 || segundos < 0 || segundos > 59) {
+        cout << "Hora inválida. Asegúrate de ingresar valores correctos." << endl;
+        return 1;
+    }
+    segundos++;
+
+    if (segundos == 60) {
+        segundos = 0;
+        minutos++;
+        if (minutos == 60) {
+            minutos = 0;
+            horas++;
+            if (horas == 24) {
+                horas = 0;
+            }
+        }
+    }
+    cout << "La hora un segundo después es: ";
+    cout << (horas < 10 ? "0" : "") << horas << ":"
+         << (minutos < 10 ? "0" : "") << minutos << ":"
+         << (segundos < 10 ? "0" : "") << segundos << endl;
+
+    return 0;
+}

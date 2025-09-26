@@ -1,0 +1,26 @@
+#include <iostream>
+#include <string>
+#include <cmath>
+using namespace std;
+
+int main() {
+    string binario;
+    int decimal = 0;
+
+    cout << "Ingresa un número binario (solo 0s y 1s): ";
+    cin >> binario;
+    int longitud = binario.length();
+    for (int i = 0; i < longitud; ++i) {
+        if (binario[i] == '1') {
+            decimal += pow(2, longitud - 1 - i);
+        } else if (binario[i] != '0') {
+            cout << "Entrada inválida: solo se permiten 0s y 1s." << endl;
+            return 1;
+        }
+    }
+
+    cout << "El número decimal equivalente es: " << decimal << endl;
+
+    return 0;
+}
+

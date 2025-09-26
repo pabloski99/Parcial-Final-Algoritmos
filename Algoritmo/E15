@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+int nota;
+    char calificacion;
+    cout << "Ingresa la calificación (0 a 100): ";
+    cin >> nota;
+    if (nota >= 90 && nota <= 100) {
+        calificacion = 'A';
+    } else if (nota >= 80 && nota < 90) {
+        calificacion = 'B';
+    } else if (nota >= 70 && nota < 80) {
+        calificacion = 'C';
+    } else if (nota >= 60 && nota < 70) {
+        calificacion = 'D';
+    } else if (nota >= 0 && nota < 60) {
+        calificacion = 'F';
+    } else {
+        cout << "La calificación ingresada no es válida." << endl;
+        return 1;
+    }
+    cout << "La calificación alfabética es: " << calificacion << endl;
+
+ return 0;
+}

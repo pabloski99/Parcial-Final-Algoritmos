@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    float num1, num2;
+    cout << "Ingresa el primer número (float): ";
+    cin >> num1;
+
+    cout << "Ingresa el segundo número (float): ";
+    cin >> num2;
+    float suma = num1 + num2;
+    float resta = num1 - num2;
+    float multiplicacion = num1 * num2;
+
+    cout << "\nResultados:\n";
+    cout << "Suma: " << suma << endl;
+    cout << "Resta: " << resta << endl;
+    cout << "Multiplicación: " << multiplicacion << endl;
+
+    return 0;
+}
+

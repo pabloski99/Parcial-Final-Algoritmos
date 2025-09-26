@@ -1,0 +1,35 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int N;
+
+    // Leer el valor límite
+    cout << "Ingresa el valor de N (mayor o igual a 2): ";
+    cin >> N;
+
+    if (N < 2) {
+        cout << "No hay números primos menores que 2." << endl;
+        return 1;
+    }
+
+    cout << "Números primos desde 2 hasta " << N << ":\n";
+
+    for (int num = 2; num <= N; ++num) {
+        bool esPrimo = true;
+
+        for (int i = 2; i <= num / 2; ++i) {
+            if (num % i == 0) {
+                esPrimo = false;
+                break;
+            }
+        }
+
+        if (esPrimo) {
+            cout << num << " ";
+        }
+    }
+
+    cout << endl;
+    return 0;
+}

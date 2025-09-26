@@ -1,0 +1,25 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    int decimal;
+    string binario = "";
+    cout << "Ingresa un número decimal entero: ";
+    cin >> decimal;
+    if (decimal < 0) {
+        cout << "Por favor ingresa un número entero no negativo." << endl;
+        return 1;
+    }
+    if (decimal == 0) {
+        binario = "0";
+    } else {
+        while (decimal > 0) {
+            binario = to_string(decimal % 2) + binario;
+            decimal /= 2;
+        }
+    }
+    cout << "El número en binario es: " << binario << endl;
+
+    return 0;
+}

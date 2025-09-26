@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int numero, contador = 0;
+    cout << "Ingresa un número entero positivo: ";
+    cin >> numero;
+    if (numero <= 1) {
+        cout << numero << " no es un número primo." << endl;
+        return 0;
+    }
+    for (int i = 2; i <= numero / 2; ++i) {
+        if (numero % i == 0) {
+            contador++;
+            break;
+        }
+    }
+
+    if (contador == 0) {
+        cout << numero << " es un número primo." << endl;
+    } else {
+        cout << numero << " no es un número primo." << endl;
+    }
+
+    return 0;
+}

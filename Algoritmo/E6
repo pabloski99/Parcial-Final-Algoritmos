@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+ float centigrados, kelvin;
+    cout << "Ingresa la temperatura en grados centígrados: ";
+    cin >> centigrados;
+    kelvin = centigrados + 273.15;
+
+    cout << "La temperatura en grados Kelvin es: " << kelvin << " K" << endl;
+
+return 0;
+
+}

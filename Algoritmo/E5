@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+  float centigrados, fahrenheit;
+
+    cout << "Ingresa la temperatura en grados centígrados: ";
+    cin >> centigrados;
+    fahrenheit = (centigrados * 9.0 / 5.0) + 32;
+
+    cout << "La temperatura en grados Fahrenheit es: " << fahrenheit << "°F" << endl;
+
+    return 0;
+}

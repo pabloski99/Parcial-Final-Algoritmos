@@ -1,0 +1,42 @@
+#include <iostream>
+using namespace std;
+
+bool esBisiesto(int anio) {
+    return (anio % 4 == 0 && anio % 100 != 0) || (anio % 400 == 0);
+}
+
+int main() {
+    int dia, mes, anio;
+
+    // Leer la fecha
+    cout << "Ingresa el día: ";
+    cin >> dia;
+    cout << "Ingresa el mes (1–12): ";
+    cin >> mes;
+    cout << "Ingresa el año: ";
+    cin >> anio;
+
+    int diasMes[] = { 0, 31, 28, 31, 30, 31, 30,
+                      31, 31, 30, 31, 30, 31 };
+
+    if (esBisiesto(anio)) {
+        diasMes[2] = 29;
+    }
+    if (mes < 1 || mes > 12 || dia < 1 || dia > diasMes[mes]) {
+        cout << "Fecha inválida." << endl;
+        return 1;
+    }
+
+    dia++;
+    if (dia > diasMes[mes]) {
+        dia = 1;
+        mes++;
+        if (mes > 12) {
+            mes = 1;
+            anio++;
+        }
+    }
+    cout << "La fecha del día siguiente es: " << dia << "/" << mes << "/" << anio << endl;
+
+    return 0;
+}

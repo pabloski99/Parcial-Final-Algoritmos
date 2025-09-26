@@ -1,0 +1,24 @@
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+    double radio;
+    const double PI = 3.14159265359;
+
+
+    cout << "Ingresa el valor del radio: ";
+    cin >> radio;
+    double longitud = 2 * PI * radio;
+
+    double area = PI * pow(radio, 2);
+
+    double volumen = (4.0 / 3.0) * PI * pow(radio, 3);
+    cout << "\nResultados:\n";
+    cout << "Longitud de la circunferencia: " << longitud << endl;
+    cout << "Área del círculo: " << area << endl;
+    cout << "Volumen de la esfera: " << volumen << endl;
+
+    return 0;
+}

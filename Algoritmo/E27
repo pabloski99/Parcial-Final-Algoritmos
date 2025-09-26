@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num1, num2, num3;
+
+    cout << "Ingresa el primer número de tres cifras: ";
+    cin >> num1;
+    cout << "Ingresa el segundo número de tres cifras: ";
+    cin >> num2;
+    cout << "Ingresa el tercer número de tres cifras: ";
+    cin >> num3;
+
+    if (num1 < 100 || num1 > 999 || num2 < 100 || num2 > 999 || num3 < 100 || num3 > 999) {
+        cout << "Todos los números deben tener exactamente tres cifras (entre 100 y 999)." << endl;
+        return 1;
+    }
+    int mayor = num1;
+    if (num2 > mayor) {
+        mayor = num2;
+    }
+    if (num3 > mayor) {
+        mayor = num3;
+    }
+
+    cout << "El número mayor de tres cifras es: " << mayor << endl;
+
+    return 0;
+}

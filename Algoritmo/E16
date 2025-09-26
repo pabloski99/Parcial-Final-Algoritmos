@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    float precioOriginal, porcentajeDescuento, descuento, precioFinal;
+    cout << "Ingresa el precio original del producto: ";
+    cin >> precioOriginal;
+
+    cout << "Ingresa el porcentaje de descuento (por ejemplo, 20 para 20%): ";
+    cin >> porcentajeDescuento;
+    descuento = (precioOriginal * porcentajeDescuento) / 100;
+    precioFinal = precioOriginal - descuento;
+    cout << "\nDescuento aplicado: $" << descuento << endl;
+    cout << "Precio final con descuento: $" << precioFinal << endl;
+
+
+ return 0;
+}
